@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+solution/results/gui/
+~$*.docx
+*.tmp
+solution/camera_setup_log.txt

@@ -1,0 +1,66 @@
+{
+  "rotation_angles_deg": [
+    -30,
+    -25,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "per_image": {
+    "20261218_144915.jpg": {
+      "base_angle_deg": 0.88,
+      "n": 13,
+      "mae_deg": 1.066,
+      "max_abs_err_deg": 2.127
+    },
+    "20261219_110403.jpg": {
+      "base_angle_deg": -2.73,
+      "n": 13,
+      "mae_deg": 0.488,
+      "max_abs_err_deg": 1.775
+    },
+    "20261219_113147.jpg": {
+      "base_angle_deg": -4.07,
+      "n": 13,
+      "mae_deg": 1.216,
+      "max_abs_err_deg": 2.32
+    },
+    "20261221_094538.jpg": {
+      "base_angle_deg": -0.91,
+      "n": 13,
+      "mae_deg": 0.637,
+      "max_abs_err_deg": 1.645
+    },
+    "20261221_094540.jpg": {
+      "base_angle_deg": -0.28,
+      "n": 13,
+      "mae_deg": 1.727,
+      "max_abs_err_deg": 2.702
+    },
+    "20261221_094756.jpg": {
+      "base_angle_deg": 4.29,
+      "n": 13,
+      "mae_deg": 1.14,
+      "max_abs_err_deg": 3.466
+    },
+    "20261221_094845.jpg": {
+      "base_angle_deg": -3.15,
+      "n": 13,
+      "mae_deg": 0.423,
+      "max_abs_err_deg": 1.007
+    }
+  },
+  "overall": {
+    "n_tests": 91,
+    "mae_deg": 0.957,
+    "max_abs_err_deg": 3.47
+  }
+}
